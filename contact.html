@@ -13,7 +13,182 @@ rel="stylesheet">
 </head>
 <body> 
 <!-- Le contenu de la page sera ajoute ici --> 
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">AfriConnect Summit 2026</a>
+        </div>
+        <button class="hamburger" type="button"></button>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="programme.html">Programme</a></li>
+            <li><a href="intervenants.html">Intervenants</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><button class="theme-toggle" type="button">Mode sombre</button></li>
+        </ul>
+    </nav>
+</header>
 
+<main>
+
+   <!-- ENTETE DE PAGE -->
+   <section id="entete-page">
+      <h1>Contact & Inscription</h1>
+      <p class="fil-ariane"><a href="index.html">Accueil</a>>Contact</p>
+   </section>
+
+   <!-- FORMULAIRE D'INSCRIPTION -->
+    <section id="inscriptions">
+      <div class="colonnes-inscription">
+         <div class="colonne-formulaire">
+            <h2>Formulaire d'inscription</h2>
+            <form action="" class="Formulaire-d'inscription">
+
+               <div class="groupe-champ">
+                  <label for="nom-complet">Nom complet</label>
+                  <input type="text" id="nom-complet" name="nom-complet">
+                  <span class="message-erreur" id="nom-complet-erreur"></span>
+               </div>
+
+               <div class="groupe-champ">
+                  <label for="email">Adresse email</label>
+                  <input type="email" id="email" name="email">
+                  <span class="message-erreur" id="email-erreur"></span>
+               </div>
+
+               <div class="groupe-champ">
+                  <label for="telephone">Téléphone</label>
+                  <input type="tel" id="telephone" name="telephone">
+                  <span class="message-erreur" id="telephone-erreur"></span>
+               </div>
+
+                <div class="groupe-champ">
+                  <label for="type-participation">Type de participation</label>
+                  <select name="type-participation" id="type-participation" required>
+                     <option value="">-- Sélectionner --</option>
+                     <option value="senegal">Visiteur</option>
+                     <option value="gabon">Exposant</option>
+                     <option value="nigeria">Intervenant</option>
+                     <option value="kenya">Presse</option>
+                     <option value="maroc">Sponsor</option>
+                  </select>
+                  <span id="message-erreur" class="type-participation-erreur"></span>
+               </div>
+
+               <div class="groupe-champ">
+                  <label for="pays">Pays</label>
+                  <select name="pays" id="pays" required>
+                     <option value="">-- Sélectionner --</option>
+                     <option value="senegal">Sénégal</option>
+                     <option value="gabon">Gabon</option>
+                     <option value="nigeria">Nigéria</option>
+                     <option value="kenya">Kenya</option>
+                     <option value="maroc">Maroc</option>
+                     <option value="afrique du sud">Afrique du Sud</option>
+                     <option value="ethiopie">Ethiopie</option>
+                     <option value="cote d'ivoire">Cote d'Ivoire</option>
+                     <option value="rwanda">Rwanda</option>
+                     <option value="ouganda">Ouganda</option>
+                     <option value="cameroun">Cameroun</option>
+                     <option value="tunisie">Tunisie</option>
+                     <option value="autre">Autre</option>
+                  </select>
+                  <span id="pays-erreur" class="message-erreur"></span>
+               </div>
+
+               <div class="groupe-champ">
+                  <label for="message">Message de motivation</label>
+                  <textarea name="message" id="message" rows="5" required minlength="20"></textarea>
+                   <span id="message-erreur" class="message-erreur"></span>
+               </div>
+
+               <button type="submit" class="btn btn-secondary">Envoyer</button>
+               <p id="message-succes">
+                  ✅Merci! Votre inscription a bien été enregistrée
+               </p>
+            </form>
+         </div>
+
+         <div class="colonne-infos">
+            <h2>Informations pratiques</h2>
+            <ul class="liste-infos">
+               <li><strong>Lieu :</strong> Centre de conférence de Dakar, Sénégal</li>
+               <li><strong>Dates :</strong> 25-27 Octobre 2026</li>
+               <li><strong>Email :</strong> AfriconnectSummit 2026@yahoo.fr</li>
+               <li><strong>Téléphone :</strong> +221 77 777 77 77</li>
+            </ul>
+         </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+     <section id="FAQ">
+         <h2>FAQ</h2>
+
+         <div class="element-faq">
+            <h3>Quel est le tarif d'inscription pour un visiteur ?</h3>
+            <p>Le tarif standard est de 150.000 FCFA, incluant l'accès aux trois jours de conférence et aux pauses café</p>
+         </div>
+
+         <div class="element-faq">
+            <h3>Puis-je m'inscrire en tant qu'intervenant après la date limite ?</h3>
+            <p>Les candidatures tardives sont examinées au cas par cas</p>
+         </div>
+
+         <div class="element-faq">
+            <h3>Le sommet propose-t-il une traduction simultanée ?</h3>
+            <p>Oui, une traduction francais-anglais est disponible dans toutes les salles principales </p>
+         </div>
+
+         <div class="element-faq">
+            <h3>Existe-t-il des tarifs réduits pour les startups ?</h3>
+            <p>Un tarif préférentiel de 80.000 FCFA est proposée aux startups de moins de deux ans sur présentation d'un justificatif </p>
+         </div>
+
+         <div class="element-faq">
+            <h3>Comment devenir sponsor de l'événement ?</h3>
+            <p>Contactez notre équipe partenariats à l'adresse sponsor@africonnectsummit.africa pour recevoir notre dossier de sponsoring</p>
+         </div>
+     </section>
+
+     <!-- CARTE -->
+      <section id="localisation">
+         <h2>NOUS TROUVER</h2>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3858.761747833077!2d-17.2917765!3d14.7259681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec1bc294eb849cf%3A0x6b44fb25ff743fc1!2sKeur%20Massar%2C%20S%C3%A9n%C3%A9gal!5e0!3m2!1sfr!2snl!4v1710000000000!5m2!1sfr!2snl" 
+                    style="border:0; width:100%; height:300px;" 
+                    allowfullscreen="" loading="lazy">
+            </iframe>
+      </section>
+</main>
+
+<footer>
+    <div >
+        <div>
+            <h3>AfriConnect Summit</h3>
+            <p>Le sommet panafricain de l'innovation, de la tech et du business.</p>
+        </div>
+        <div>
+            <h3>Navigation</h3>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="programme.html">Programme</a></li>
+                <li><a href="intervenants.html">Intervenants</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div>
+            <h3>Suivez-nous</h3>
+            <div>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+    </div>
+    <p class="droits-auteurs">&copy;<span id="anActu">2026</span>AfriConnect Summit. Tous Droits réservés.</p>
+    <button class="retour-haut" type="button">Retour en haut</button>
+</footer>
 <!-- Votre script JavaScript --> 
 <script src="js/main.js"></script>
 </body>

@@ -13,7 +13,131 @@ rel="stylesheet">
 </head>
 <body> 
 <!-- Le contenu de la page sera ajoute ici --> 
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">AfriConnect Summit 2026</a>
+        </div>
+        <button class="hamburger" type="button"></button>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="programme.html">Programme</a></li>
+            <li><a href="intervenants.html">Intervenants</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><button class="theme-toggle" type="button">Mode sombre</button></li>
+        </ul>
+    </nav>
+</header>
 
+<main>
+
+  <!-- ENTETE DE PAGE -->
+   <section id="entete-page">
+      <h1>Intervenants</h1>
+       <p class="fil-ariane"><a href="index.html">Accueil</a>>Intervenants</p>
+   </section>
+
+   <!-- FILTRAGE DYNAMIQUE -->
+    <section>
+      <div>
+          <button class="bouton-filtre" type="button" id="filtre-tous">Tous</button>
+          <button class="bouton-filtre" type="button" id="filtre-IA-tech">IA & Tech</button>
+          <button class="bouton-filtre" type="button" id="filtre-Business">Business</button>
+          <button class="bouton-filtre" type="button" id="filtre-design">Design</button>
+          <button class="bouton-filtre" type="button" id="filtre-data">Data</button>
+      </div>
+    </section>
+
+    <!-- GRILLE D'INTERVENANTS -->
+     <section id="intervenants" class="grille-intervenants-complete">
+        <div class="card-intervenants">
+            <img src="images/1.jpg" alt="Portrait de Fatma Diop"  width="50">
+            <h3>Fatma DIOP</h3>
+            <p>Fondatrice, TecchAfrika Ventures</p>
+            <p>Sénégal</p>
+        </div>
+
+        <div class="card-intervenants">
+            <img src="images/2.jpg" alt="Portrait de Makhmouth Diop"  width="50">
+            <h3>Makhmouth DIOP</h3>
+            <p>Directeur IA, Libreville labs</p>
+            <p>Gabon</p>
+        </div>
+
+        <div class="card-intervenants">
+            <img src="images/3.jpg" alt="Portrait de Astou Diop"  width="50">
+            <h3>Astou DIOP</h3>
+            <p>CEO, DesignHub CONGO</p>
+            <p>RD Congo</p>
+          </div>
+
+          <div class="card-intervenants">
+            <img src="images/4.jpg" alt="Portrait de Nazir Diop" width="50">
+            <h3>Nazir DIOP</h3>
+            <p>Chief Data Officer, Nairobi Analytics</p>
+            <p>Cote D'Ivoire</p>
+          </div>
+          <div class="card-intervenants">
+            <img src="images/13.jpg" alt="Portrait de Sokhna SECK">
+            <h3>Sokhna SECK</h3>
+            <p>CTO, Kigali AI Collective</p>
+            <p>Rwanda</p>
+          </div>
+          <div class="card-intervenants">
+            <img src="images/14.jpg" alt="Portrait de Abdoulaye Seck">
+            <h3>Abdoulaye SECK</h3>
+            <p>Associé, Continental Capital</p>
+            <p>Ouganda</p>
+          </div>
+          <div class="card-intervenants">
+            <img src="images/15.jpg" alt="Portrait de Frida SECK">
+            <h3>Frida SECK</h3>
+            <p>Directeur créatif, Addis studio</p>
+            <p>Ethiopie</p>
+          </div>
+          <div class="card-intervenants">
+            <img src="images/16.jpg" alt="Portrait de Omar SECK">
+            <h3>Omar SECK</h3>
+            <p>Data scientist principale, Casablanca Insights</p>
+            <p>Algérie</p>
+          </div>
+          <div class="card-intervenants">
+            <img src="images/15.jpg" alt="Portrait de Josephine SECK">
+            <h3>Josephine SECK</h3>
+            <p>CEO, Johannesburg Ventures</p>
+            <p>Afrique du Sud</p>
+          </div>
+     </section>
+</main>
+
+<footer>
+    <div >
+        <div>
+            <h3>AfriConnect Summit</h3>
+            <p>Le sommet panafricain de l'innovation, de la tech et du business.</p>
+        </div>
+        <div>
+            <h3>Navigation</h3>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="programme.html">Programme</a></li>
+                <li><a href="intervenants.html">Intervenants</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div>
+            <h3>Suivez-nous</h3>
+            <div>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+    </div>
+    <p class="droits-auteurs">&copy;<span id="anActu">2026</span>AfriConnect Summit. Tous Droits réservés.</p>
+    <button class="retour-haut" type="button">Retour en haut</button>
+</footer>
 <!-- Votre script JavaScript --> 
 <script src="js/main.js"></script>
 </body>
