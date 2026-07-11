@@ -3,11 +3,7 @@
 <head> 
 <meta charset="UTF-8"> 
 <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-<title>AfriConnect — Accueil</title> 
-<!-- Bootstrap 5 via CDN : feuille de style --> 
-<link 
-href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" 
-rel="stylesheet"> 
+<title>AfriConnect — Accueil</title>  
 <!-- Votre feuille de style personnelle --> 
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -32,27 +28,31 @@ rel="stylesheet">
 
 <main>
     <!-- SECTION HERO -->
-     <section class="hero" id="hero">
+     <section class="hero">
         <h1>Africonnect Summit 2026</h1>
         <p class="hero-subtitle">Le rendez-vous panafricain de l'innovation</p>
 
-        <div>
+        <div class="actions-hero">
             <a href="contact.html" class="btn btn-primary">S'inscrire maintenant</a>
             <a href="programme.html" class="btn btn-secondary">Voir le programme</a>
         </div>
 
         <div class="compte-rebours" id="compte-rebours">
             <div class="element-compte-rebours">
-                <span class="nombre-compte-rebours" id="jours">128 Jours</span>
+                <span class="nombre-compte-rebours" id="jours">128</span>
+                <span class="etiquette-compte-rebours" >jours</span>
             </div>
             <div class="element-compte-rebours">
                 <span class="nombre-compte-rebours" id="heures">14</span>
+                <span class="etiquette-compte-rebours" >heures </span>
             </div>
             <div class="element-compte-rebours">
-                <span class="nombre-compte-rebours" id="minutes">32</span>
+                <span class="nombre-compte-rebours" id="minutes">32 </span>
+                <span class="etiquette-compte-rebours" >minutes</span>
             </div>
             <div class="element-compte-rebours">
-                <span class="nombre-compte-rebours" id="secondes">05</span>
+                <span class="nombre-compte-rebours" id="secondes">05 </span>
+                <span class="etiquette-compte-rebours">secondes</span>
             </div>
         </div>
      </section>
@@ -62,16 +62,20 @@ rel="stylesheet">
         <h2>Nos chiffres cles</h2>
         <div class="grille-statistiques">
             <div class="card-statistique">
-                <span class="nombre-statistique">+ 1500 participants attendus</span>
+                <span class="nombre-statistique">+ 1500 </span>
+                <span class="etiquette-statistique"> participants attendus</span>
              </div>
              <div class="card-statistique">
-                <span class="nombre-statistique">50 intervenants experts</span>
+                <span class="nombre-statistique">50 </span>
+                <span class="etiquette-statistique"> intervenants experts</span>
              </div>
              <div class="card-statistique">
-                <span class="nombre-statistique">3 jours de conférence</span>
+                <span class="nombre-statistique">3 </span>
+                <span class="etiquette-statistique"> jours de conférence</span>
              </div>
              <div class="card-statistique">
-                <span class="nombre-statistique">12 pays représentés</span>
+                <span class="nombre-statistique">12 </span>
+                <span class="etiquette-statistique"> pays représentés</span>
              </div>
         </div>
       </section>
@@ -101,38 +105,38 @@ rel="stylesheet">
        </section>
 
        <!-- SECTION INTERVENANTS VEDETTES -->
-        <section id="Intervenants vedettes">
+        <section id="Intervenants-vedettes">
             <h2>Intervenants vedettes</h2>
             <div class="grille-intervenants">
                 <div class="card-intervenants">
-                    <img src="images/1.jpg" alt="Portrait de Fatma Diop"  width="50">
+                    <img src="images/1.jpg" alt="Portrait de Fatma Diop">
                     <h3>Fatma DIOP</h3>
-                    <p>Fondatrice, TecchAfrika Ventures</p>
-                    <p>Sénégal</p>
+                    <p class="titre-intervenant">Fondatrice, TecchAfrika Ventures</p>
+                    <p class="pays-intervenants">Sénégal</p>
                 </div>
 
                 <div class="card-intervenants">
-                    <img src="images/2.jpg" alt="Portrait de Makhmouth Diop"  width="50">
+                    <img src="images/2.jpg" alt="Portrait de Makhmouth Diop">
                     <h3>Makhmouth DIOP</h3>
-                    <p>Directeur IA, Libreville labs</p>
-                    <p>Gabon</p>
+                    <p class="titre-intervenant">Directeur IA, Libreville labs</p>
+                    <p class="pays-intervenants">Gabon</p>
                 </div>
 
                 <div class="card-intervenants">
-                    <img src="images/3.jpg" alt="Portrait de Astou Diop"  width="50">
+                    <img src="images/3.jpg" alt="Portrait de Astou Diop">
                     <h3>Astou DIOP</h3>
-                    <p>CEO, DesignHub CONGO</p>
-                    <p>RD Congo</p>
+                    <p class="titre-intervenant">CEO, DesignHub CONGO</p>
+                    <p class="pays-intervenants">RD Congo</p>
                 </div>
 
                 <div class="card-intervenants">
-                    <img src="images/4.jpg" alt="Portrait de Nazir Diop" width="50">
+                    <img src="images/4.jpg" alt="Portrait de Nazir Diop">
                     <h3>Nazir DIOP</h3>
-                    <p>Chief Data Officer, Nairobi Analytics</p>
-                    <p>Cote D'Ivoire</p>
+                    <p class="titre-intervenant">Chief Data Officer, Nairobi Analytics</p>
+                    <p class="pays-intervenants">Cote D'Ivoire</p>
                 </div>
             </div>
-            <a href="intervenants.html" class="btn btn-secondary">Voir tous les intervenants</a>
+            <a href="intervenants.html" class="btn btn-primary" >Voir tous les intervenants</a>
         </section>
 
         <!-- SECTION SPONSORS -->
@@ -140,28 +144,28 @@ rel="stylesheet">
             <h2>Nos partenaires</h2>
             <div class="niveaux-sponsors">
                 <div class="sponsor-or">
-                    <h3>Partenaires Or</h3>
+                    <h3 class="niveau-sponsor">Partenaires Or</h3>
                     <div class="logos-sponsors"> 
-                        <img src="images/5.jpg" alt="logo sponsor Or 1" width="50">
-                        <img src="images/6.jpg" alt="logo sponsor Or 2" width="50">
+                        <img src="images/5.jpg" alt="logo sponsor Or 1" >
+                        <img src="images/6.jpg" alt="logo sponsor Or 2">
                     </div>
                 </div>
 
                 <div class="sponsor-argent">
-                    <h3>Partenaires Argent</h3>
+                    <h3 class="niveau-sponsor">Partenaires Argent</h3>
                     <div class="logos-sponsors"> 
-                        <img src="images/7.jpg" alt="logo sponsor Or 1" width="50">
-                        <img src="images/8.jpg" alt="logo sponsor Or 2" width="50">
-                        <img src="images/9.jpg" alt="logo sponsor Or 2" width="50">
+                        <img src="images/7.jpg" alt="logo sponsor Or 1">
+                        <img src="images/8.jpg" alt="logo sponsor Or 2">
+                        <img src="images/9.jpg" alt="logo sponsor Or 2">
                     </div>
                 </div>
 
                  <div class="sponsor-bronze">
-                    <h3>Partenaires Bronze</h3>
+                    <h3 class="niveau-sponsor">Partenaires Bronze</h3>
                     <div class="logos-sponsors"> 
-                        <img src="images/10.jpg" alt="logo sponsor Or 1" width="50">
-                        <img src="images/11.jpg" alt="logo sponsor Or 2" width="50">
-                        <img src="images/12.jpg" alt="logo sponsor Or 2" width="50">
+                        <img src="images/10.jpg" alt="logo sponsor Or 1">
+                        <img src="images/11.jpg" alt="logo sponsor Or 2">
+                        <img src="images/12.jpg" alt="logo sponsor Or 2">
                     </div>
                 </div>
             </div>
@@ -169,12 +173,15 @@ rel="stylesheet">
 </main>
 
 <footer>
-    <div >
-        <div>
+    <div class="colonnes-pied-page">
+        <div class="colonne-pied-page">
+             <div class="logo">
+            <a href="index.html"><img src="images/18.jpeg" alt="logo AfriConnect Summit" width="50">AfriConnect Summit 2026</a>
+        </div>
             <h3>AfriConnect Summit</h3>
             <p>Le sommet panafricain de l'innovation, de la tech et du business.</p>
         </div>
-        <div>
+        <div class="colonne-pied-page">
             <h3>Navigation</h3>
             <ul>
                 <li><a href="index.html">Accueil</a></li>
@@ -183,9 +190,9 @@ rel="stylesheet">
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </div>
-        <div>
+        <div class="colonne-pied-page">
             <h3>Suivez-nous</h3>
-            <div>
+            <div class="icones-sociales">
                 <a href="#">Facebook</a>
                 <a href="#">Twitter</a>
                 <a href="#">LinkedIn</a>
@@ -194,9 +201,9 @@ rel="stylesheet">
         </div>
     </div>
     <p class="droits-auteurs">&copy;<span id="anActu">2026</span>AfriConnect Summit. Tous Droits réservés.</p>
-    <button class="retour-haut" type="button">Retour en haut</button>
 </footer>
 <!-- Votre script JavaScript --> 
+ <button id="btnTop" onclick="scrollToTop()">↑</button>
 <script src="js/main.js"></script>
 </body>
 </html>
