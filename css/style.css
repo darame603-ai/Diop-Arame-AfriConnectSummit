@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Cossette+Texte:wght@400;700&family=Edu+AU+VIC+WA+NT+Guides:wght@400..700&family=Finlandica+Headline:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+/* VARIABLES */
+:root{
+    --couleur-principale: #2d6a4f;
+    --couleur-accent: #74c69d;
+    --couleur-secondaire: #95d5b2;
+    --couleur-fond: #fff;
+    --couleur-fond-carte: #fff;
+    --couleur-texte: #060606;
+
+    --police-titre: "Cossette Texte", sans-serif;
+    --police-texte: "Roboto", sans-serif;
+}
+
+/* STYLES DE BASE */
+body{
+    font-family: var(--police-titre);
+    color: var(--couleur-texte);
+    background-color: var(--couleur-fond);
+    line-height: 1.6;
+}
+h1, h2, h3{
+    font-family: var(--police-titre);
+    color: var(--couleur-principale);
+    margin-bottom: 20px;
+}
+h1{
+    font-size: 40px;
+}
+h2{
+    font-size: 28px;
+}
+h3{
+    font-size: 20px;
+}
+p{
+    margin-bottom: 10px;
+}
+a{
+    color: var(--couleur-accent);
+}
+
+/* LAYOUT : NAVBAR*/
+.navbar{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--police-titre);
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--couleur-principale);
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--police-titre);
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--couleur-principale);
+}
+.nav-links{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.nav-links a{
+    color: var(--police-texte);
+}
+.hero-subtitle{
+    display: center;
+}
