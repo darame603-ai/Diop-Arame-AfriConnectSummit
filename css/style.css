@@ -22,6 +22,7 @@ a{
     --couleur-fond: #ecf1e5;
     --couleur-fond-carte: #fff;
     --couleur-texte: #060606;
+    --couleur-validation: #547c14;
 
     --police-titre: "Cossette Texte", sans-serif;
     --police-texte: "Roboto", sans-serif;
@@ -75,7 +76,7 @@ a{
     width: 100%;
     z-index: 100;
 }
-.logo{
+.logo a {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -93,7 +94,25 @@ a{
     gap: 20px;
 }
 .nav-links a{
-    color: var(--police-texte);
+    color: white;
+    transition: color 0.3s;
+    font-family: var(--police-titre);
+}
+.nav-links a:hover{
+    color: var(--couleur-accent);
+}
+.nav-links a.actif {
+    font-weight: bold;
+    border-bottom: 2px solid white;
+    padding-bottom: 4px;
+}
+.hamburger{
+    display: none;
+    width: 32px;
+    position: relative;
+    background: none;
+    border: none;
+    cursor: pointer;
 }
 /* Contenu des pages */
 main{
@@ -118,7 +137,9 @@ section{
     background-size: cover;
     background-position: center 30%;
 }
-
+.hero h1{
+    color: white ;
+}
 .hero-subtitle{
     font-size: 18px;
     margin-bottom: 30px;
@@ -159,16 +180,26 @@ section{
     padding: 12px;
     border-radius: 6px;
     font-weight: bold;
+    transition: transform 0.5s,box-shadow 0.2s;
+}
+.btn:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px #d8f3dc;
+    background-color: var(--couleur-principale);
 }
 .btn-primary{
     background-color: var(--couleur-accent);
     color: white;
-    border: var(--couleur-accent);
+    border: 1px solid #97a97c;
 }
 .btn-secondary{
     background-color: transparent;
     border: 2px solid var(--couleur-accent);
     color: var(--couleur-accent);
+}
+.btn-secondary:hover{
+    background-color: var(--couleur-accent);
+    color: white;
 }
 
 /* Carte statistiques */
@@ -243,6 +274,10 @@ section{
     object-fit: cover;
     object-position: top;
     margin-bottom: 15px;
+    transition: transform 0.4s;
+}
+.card-intervenants:hover img{
+    transform: scale(1.05);
 }
 .titre-intervenant{
     font-size: 14px;
@@ -255,17 +290,21 @@ section{
 }
 
 /* Filtres intervenants */
-.boutons-filtre{
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-    margin-bottom: 30px;
-    justify-content: center;
-}
-.bouton-filtre{
-    padding: 10px 20px;
-    border: 1px solid white;
+.bouton-filtre {
+    padding: 10px 22px;
+    border: 2px solid #dddddd;
+    border-radius: 30px;
     background-color: var(--couleur-fond-carte);
+    color: var(--couleur-texte);
+    font-family: var(--police-texte);
+    font-weight: bold;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.bouton-filtre:hover {
+    background-color: var(--couleur-accent);
+    color: white;
+    border-color: var(--couleur-accent);
 }
 
 /* Sponsors */
@@ -273,8 +312,6 @@ section{
     display: flex;
     flex-direction: column;
     gap: 30px;
-}
-.niveau-sponsor{
     text-align: center;
 }
 .logos-sponsors{
@@ -335,64 +372,155 @@ section{
     border: 1px solid white;
     background-color: var(--couleur-fond-carte);
 }
-#tableau-programme{
+.tableau-programme{
     width: 100%;
     border-collapse: collapse;
     margin-top: 20px;
     background-color: white;
 }
-#tableau-programme th,
-#tableau-programme td{
+.tableau-programme tbody tr{
+    transition: 0.2s;
+}
+.tableau-programme tbody tr:hover{
+    background-color: #f2f2f2;
+}
+.tableau-programme th,
+.tableau-programme td{
     border: 1px solid #87986a;
     padding: 12px 15px;
     text-align: left;
 }
-#tableau-programme th{
+.tableau-programme th{
     background-color: var(--couleur-principale);
     color: white;
 }
 /* Formulaire de contact */
-.colonnes-inscription{
+#inscriptions {
+    padding: 60px 40px;
+}
+
+.colonnes-inscription {
     display: flex;
     gap: 40px;
     flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
 }
-.colonne-formulaire{
+
+.colonne-formulaire {
     flex: 2;
-    min-width: 280px;
+    min-width: 300px;
 }
-.colonne-infos{
+
+.colonne-infos {
     flex: 1;
-    min-width: 220px;
+    min-width: 250px;
+    background-color: var(--couleur-fond-carte);
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 12px #eeeeee;
+    height: fit-content;
 }
-.groupe-champ{
+
+.groupe-champ {
     margin-bottom: 20px;
+    text-align: left;
 }
-.groupe-champ label{
+
+.groupe-champ label {
     display: block;
     margin-bottom: 6px;
     font-weight: bold;
 }
-.text-contact{
-    text-align: left;
-}
+
 .groupe-champ input,
 .groupe-champ select,
-.groupe-champ textarea{
+.groupe-champ textarea {
     width: 100%;
     padding: 10px;
-    border: 1px solid white;
+    border: 2px solid #dddddd;
     border-radius: 6px;
     font-family: var(--police-texte);
 }
-.message-erreur{
-    color: red;
-    font-size: 13px;
-}
-.liste-infos li{
-    margin-bottom: 10px;
+
+.groupe-champ input:focus,
+.groupe-champ select:focus,
+.groupe-champ textarea:focus {
+    border-color: var(--couleur-accent);
+    outline: none;
 }
 
+.message-erreur {
+    display: block;
+    color: red;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.liste-infos li {
+    margin-bottom: 12px;
+    list-style: none;
+}
+
+#FAQ {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.element-faq {
+    max-width: 800px;
+    margin: 0 auto 15px;
+    text-align: left;
+    border: 2px solid #dddddd;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: var(--couleur-fond-carte);
+    transition: border-color 0.3s;
+}
+
+.element-faq[open] {
+    border-color: var(--couleur-accent);
+}
+
+.element-faq summary {
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+    position: relative;
+    padding-right: 30px;
+}
+
+.element-faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.element-faq summary::after {
+    content: "+";
+    position: absolute;
+    right: 0;
+    top: 0;
+    font-size: 20px;
+    color: var(--couleur-accent);
+}
+
+.element-faq[open] summary::after {
+    content: "−";
+}
+
+.element-faq p {
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+#localisation {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+#localisation iframe {
+    max-width: 1000px;
+    margin: 20px auto 0;
+    border-radius: 12px;
+}
 /* Pied de page */
 footer{
     background-color: var(--couleur-principale);
@@ -442,3 +570,134 @@ footer{
     margin-top: 25px;
     font-size: 13px;
 }
+/* cartes effets au survol et bordure verte */
+@keyframes pulseVert {
+    0% {
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.6);
+        border-color: var(--couleur-validation);
+    }
+    70% {
+        box-shadow: 0 0 0 12px rgba(34, 197, 94, 0);
+        border-color: var(--couleur-validation);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
+        border-color: var(--couleur-validation);
+    }
+}
+.card-statistique,
+.pp-card,
+.card-intervenants,
+.card-thematique {
+    border: 2px solid #97a97c;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.4s;
+}
+
+.card-statistique:hover,
+.pp-card:hover,
+.card-intervenants:hover,
+.card-thematique:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px #d8f3dc;
+    border-color: var(--couleur-validation);
+     animation: pulseVert 1.5s infinite;
+}
+
+@media (max-width: 750px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .grille-statistiques,
+    .grille-pp,
+    .grille-intervenants,
+    .grille-intervenants-complete,
+    .grille-thematique {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .navigation {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .colonnes-pied-page {
+        flex-direction: column;
+    }
+     .colonnes-inscription {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 350px) {
+    main section,
+    .onglets,
+    #thematiques {
+        padding: 30px 15px;
+    }
+
+    .grille-statistiques,
+    .grille-pp,
+    .grille-intervenants,
+    .grille-intervenants-complete,
+    .grille-thematique {
+        grid-template-columns: 1fr;
+    }
+
+    .actions-hero {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .actions-hero .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .compte-rebours {
+        gap: 8px;
+    }
+
+    .element-compte-rebours {
+        min-width: 60px;
+        padding: 10px;
+    }
+
+    .boutons-filtre {
+        gap: 8px;
+    }
+
+    .tableau-programme th,
+    .tableau-programme td {
+        padding: 8px;
+        font-size: 13px;
+    }
+    .logo {
+        font-size: 15px;
+    }
+    .logo-texte-complet {
+    display: none;
+}
+
+.logo-texte-court {
+    display: block;
+}
+
+.logo img {
+    width: 32px;
+}
+}
+
+

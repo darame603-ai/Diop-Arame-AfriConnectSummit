@@ -19,7 +19,7 @@
             <li><a href="index.html">Accueil</a></li>
             <li><a href="programme.html">Programme</a></li>
             <li><a href="intervenants.html">Intervenants</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html" class="actif">Contact</a></li>
             <li><button class="theme-toggle" type="button">Mode sombre</button></li>
         </ul>
     </nav>
@@ -38,7 +38,7 @@
       <div class="colonnes-inscription">
          <div class="colonne-formulaire">
             <h2 class="text-contact">Formulaire d'inscription</h2>
-            <form action="" class="Formulaire-d'inscription">
+            <form action="" class="Formulaire-inscription">
 
                <div class="groupe-champ">
                   <label for="nom-complet">Nom complet</label>
@@ -68,7 +68,7 @@
                      <option value="kenya">Presse</option>
                      <option value="maroc">Sponsor</option>
                   </select>
-                  <span id="message-erreur" class="type-participation-erreur"></span>
+                  <span id="type-participation-erreur" class="message-erreur"></span>
                </div>
 
                <div class="groupe-champ">
@@ -95,7 +95,7 @@
                <div class="groupe-champ">
                   <label for="message">Message de motivation</label>
                   <textarea name="message" id="message" rows="5" required minlength="20"></textarea>
-                   <span id="message-erreur" class="message-erreur"></span>
+                   <span id="message-texte-erreur" class="message-erreur"></span>
                </div>
 
                <button type="submit" class="btn btn-secondary">Envoyer</button>
@@ -110,7 +110,7 @@
             <ul class="liste-infos">
                <li><strong>📍Lieu :</strong> Centre de conférence de Dakar, Sénégal</li>
                <li><strong>📆Dates :</strong> 25-27 Octobre 2026</li>
-               <li><strong>📤Email :</strong> AfriconnectSummit 2026@yahoo.fr</li>
+               <li><strong>📤Email :</strong> AfriconnectSummit2026@yahoo.fr</li>
                <li><strong>📞Téléphone :</strong> +221 77 777 77 77</li>
             </ul>
          </div>
@@ -119,33 +119,33 @@
 
     <!-- FAQ -->
      <section id="FAQ">
-         <h2>FAQ</h2>
+    <h2>FAQ</h2>
 
-         <div class="element-faq">
-            <h3>Quel est le tarif d'inscription pour un visiteur ?</h3>
-            <p>Le tarif standard est de 150.000 FCFA, incluant l'accès aux trois jours de conférence et aux pauses café</p>
-         </div>
+    <details class="element-faq">
+        <summary>Quel est le tarif d'inscription pour un visiteur ?</summary>
+        <p>Le tarif standard est de 150.000 FCFA, incluant l'accès aux trois jours de conférence et aux pauses café</p>
+    </details>
 
-         <div class="element-faq">
-            <h3>Puis-je m'inscrire en tant qu'intervenant après la date limite ?</h3>
-            <p>Les candidatures tardives sont examinées au cas par cas</p>
-         </div>
+    <details class="element-faq">
+        <summary>Puis-je m'inscrire en tant qu'intervenant après la date limite ?</summary>
+        <p>Les candidatures tardives sont examinées au cas par cas</p>
+    </details>
 
-         <div class="element-faq">
-            <h3>Le sommet propose-t-il une traduction simultanée ?</h3>
-            <p>Oui, une traduction francais-anglais est disponible dans toutes les salles principales </p>
-         </div>
+    <details class="element-faq">
+        <summary>Le sommet propose-t-il une traduction simultanée ?</summary>
+        <p>Oui, une traduction français-anglais est disponible dans toutes les salles principales</p>
+    </details>
 
-         <div class="element-faq">
-            <h3>Existe-t-il des tarifs réduits pour les startups ?</h3>
-            <p>Un tarif préférentiel de 80.000 FCFA est proposée aux startups de moins de deux ans sur présentation d'un justificatif </p>
-         </div>
+    <details class="element-faq">
+        <summary>Existe-t-il des tarifs réduits pour les startups ?</summary>
+        <p>Un tarif préférentiel de 80.000 FCFA est proposé aux startups de moins de deux ans sur présentation d'un justificatif</p>
+    </details>
 
-         <div class="element-faq">
-            <h3>Comment devenir sponsor de l'événement ?</h3>
-            <p>Contactez notre équipe partenariats à l'adresse sponsor@africonnectsummit.africa pour recevoir notre dossier de sponsoring</p>
-         </div>
-     </section>
+    <details class="element-faq">
+        <summary>Comment devenir sponsor de l'événement ?</summary>
+        <p>Contactez notre équipe partenariats à l'adresse sponsor@africonnectsummit.africa pour recevoir notre dossier de sponsoring</p>
+    </details>
+</section>
 
      <!-- CARTE -->
       <section id="localisation">
@@ -187,10 +187,6 @@
     </div>
     <p class="droits-auteurs">&copy;<span id="anActu">2026</span>AfriConnect Summit. Tous Droits réservés.</p>
 </footer>
-<!-- Votre script JavaScript --> 
-<script src="js/main.js"></script>
-</body>
-</html>
 <!-- Votre script JavaScript --> 
 <script src="js/main.js"></script>
 </body>
