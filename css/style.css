@@ -769,3 +769,32 @@ body[data-theme="dark"] .tableau-programme tbody tr:hover{
     height: 55px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
+
+.avant-fade {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.avant-fade.visible-fade {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* ---- ZOOM-IN AU SCROLL ---- */
+.anim-zoom {
+    opacity: 0;
+    transform: scale(0.85);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.anim-zoom.visible-fade {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* ---- ONGLET ACTIF (programme) ---- */
+.bouton-onglet.onglet-actif {
+    background-color: var(--couleur-accent);
+    color: white;
+    border-color: var(--couleur-accent);
+}
