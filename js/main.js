@@ -161,3 +161,138 @@ if (boutonsOnglet.length > 0) {
         });
     });
 }
+
+// MENU HAMBURGER
+const hamburger = document.querySelector('.hamburger');
+const navLinks = document.querySelector('.nav-links');
+
+if (hamburger && navLinks) {
+    hamburger.addEventListener('click', function () {
+        navLinks.classList.toggle('menu-ouvert');
+    });
+}
+
+// ---- FILTRAGE DYNAMIQUE DES INTERVENANTS ----
+const boutonsFiltre = document.querySelectorAll('.bouton-filtre');
+const cartesIntervenants = document.querySelectorAll('.card-intervenants');
+
+boutonsFiltre.forEach(function (bouton) {
+    bouton.addEventListener('click', function () {
+        boutonsFiltre.forEach(function (b) {
+            b.classList.remove('filtre-actif');
+        });
+        bouton.classList.add('filtre-actif');
+
+        const categorie = bouton.id.replace('filtre-', '').toLowerCase();
+
+        cartesIntervenants.forEach(function (carte) {
+            if (categorie === 'tous' || carte.getAttribute('data-categorie') === categorie) {
+                carte.style.display = 'block';
+            } else {
+                carte.style.display = 'none';
+            }
+        });
+    });
+});
+
+// ---- VALIDATION DU FORMULAIRE DE CONTACT ----
+const formulaire = document.querySelector('form');
+
+if (formulaire) {
+    formulaire.addEventListener('submit', function (e) {
+        e.preventDefault();
+        let formulaireValide = true;
+
+        const nomComplet = document.getElementById('nom-complet');
+        const nomCompletErreur = document.getElementById('nom-complet-erreur');
+        if (nomComplet.value.trim().length < 2) {
+            nomComplet.classList.add('champ-erreur');
+            nomComplet.classList.remove('champ-valide');
+            nomCompletErreur.textContent = 'Merci de renseigner votre nom complet.';
+            formulaireValide = false;
+        } else {
+            nomComplet.classList.remove('champ-erreur');
+            nomComplet.classList.add('champ-valide');
+            nomCompletErreur.textContent = '';
+        }
+
+        const email = document.getElementById('email');
+        const emailErreur = document.getElementById('email-erreur');
+        const regexEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!regexEmail.test(email.value.trim())) {
+            email.classList.add('champ-erreur');
+            email.classList.remove('champ-valide');
+            emailErreur.textContent = 'Adresse email invalide.';
+            formulaireValide = false;
+        } else {
+            email.classList.remove('champ-erreur');
+            email.classList.add('champ-valide');
+            emailErreur.textContent = '';
+        }
+
+        const telephone = document.getElementById('telephone');
+        const telephoneErreur = document.getElementById('telephone-erreur');
+        const chiffresTelephone = telephone.value.replace(/\D/g, '');
+        if (chiffresTelephone.length < 8) {
+            telephone.classList.add('champ-erreur');
+            telephone.classList.remove('champ-valide');
+            telephoneErreur.textContent = 'Numéro trop court (8 chiffres minimum).';
+            formulaireValide = false;
+        } else {
+            telephone.classList.remove('champ-erreur');
+            telephone.classList.add('champ-valide');
+            telephoneErreur.textContent = '';
+        }
+
+        const typeParticipation = document.getElementById('type-participation');
+        const typeParticipationErreur = document.querySelector('.type-participation-erreur');
+        if (typeParticipation.value === '') {
+            typeParticipation.classList.add('champ-erreur');
+            if (typeParticipationErreur) typeParticipationErreur.textContent = 'Merci de choisir un type de participation.';
+            formulaireValide = false;
+        } else {
+            typeParticipation.classList.remove('champ-erreur');
+            typeParticipation.classList.add('champ-valide');
+            if (typeParticipationErreur) typeParticipationErreur.textContent = '';
+        }
+
+        const pays = document.getElementById('pays');
+        const paysErreur = document.getElementById('pays-erreur');
+        if (pays.value === '') {
+            pays.classList.add('champ-erreur');
+            paysErreur.textContent = 'Merci de choisir un pays.';
+            formulaireValide = false;
+        } else {
+            pays.classList.remove('champ-erreur');
+            pays.classList.add('champ-valide');
+            paysErreur.textContent = '';
+        }
+
+        const message = document.getElementById('message');
+        if (message.value.trim().length < 20) {
+            message.classList.add('champ-erreur');
+            message.classList.remove('champ-valide');
+            formulaireValide = false;
+        } else {
+            message.classList.remove('champ-erreur');
+            message.classList.add('champ-valide');
+        }
+
+        const messageSucces = document.getElementById('message-succes');
+        if (formulaireValide) {
+            messageSucces.style.display = 'block';
+            formulaire.reset();
+            document.querySelectorAll('.champ-valide').forEach(function (champ) {
+                champ.classList.remove('champ-valide');
+            });
+        } else {
+            messageSucces.style.display = 'none';
+        }
+    });
+}
+
+// ---- ANNEE DYNAMIQUE DANS LE FOOTER ----
+const anneeActuelle = document.getElementById('anActu');
+if (anneeActuelle) {
+    anneeActuelle.textContent = new Date().getFullYear();
+}

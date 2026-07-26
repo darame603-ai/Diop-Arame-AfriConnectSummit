@@ -172,7 +172,7 @@ section{
 }
 .etiquette-compte-rebours{
     font-size: 12px;
-    color: #1c1c1e;
+    color: white;
 }
 
 .btn{
@@ -649,9 +649,24 @@ footer{
      .colonnes-inscription {
         flex-direction: column;
     }
+    .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background-color: var(--couleur-principale);
+    padding: 20px;
+    gap: 15px;
+    z-index: 99;
+}
+.nav-links.menu-ouvert {
+    display: flex;
+}
 }
 
-@media (max-width: 350px) {
+@media (max-width: 375px) {
     main section,
     .onglets,
     #thematiques {
@@ -699,6 +714,7 @@ footer{
     }
     .logo-texte-complet {
     display: none;
+    
 }
 
 .logo-texte-court {
@@ -797,4 +813,22 @@ body[data-theme="dark"] .tableau-programme tbody tr:hover{
     background-color: var(--couleur-accent);
     color: white;
     border-color: var(--couleur-accent);
+}
+
+.bouton-filtre.filtre-actif{
+    background-color: var(--couleur-accent);
+    color: white;
+    border-color: var(--couleur-accent);
+}
+
+.champ-erreur {
+    border-color: red;
+}
+.champ-valide {
+    border-color: var(--couleur-validation);
+}
+#message-succes {
+    color: var(--couleur-validation);
+    font-weight: bold;
+    margin-top: 15px;
 }
