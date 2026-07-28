@@ -245,16 +245,17 @@ if (formulaire) {
         }
 
         const typeParticipation = document.getElementById('type-participation');
-        const typeParticipationErreur = document.querySelector('.type-participation-erreur');
-        if (typeParticipation.value === '') {
-            typeParticipation.classList.add('champ-erreur');
-            if (typeParticipationErreur) typeParticipationErreur.textContent = 'Merci de choisir un type de participation.';
-            formulaireValide = false;
-        } else {
-            typeParticipation.classList.remove('champ-erreur');
-            typeParticipation.classList.add('champ-valide');
-            if (typeParticipationErreur) typeParticipationErreur.textContent = '';
-        }
+const typeParticipationErreur = document.getElementById('type-participation-erreur');
+if (typeParticipation.value === '') {
+    typeParticipation.classList.add('champ-erreur');
+    typeParticipation.classList.remove('champ-valide');
+    typeParticipationErreur.textContent = 'Veuillez choisir un type de participation.';
+    formulaireValide = false;
+} else {
+    typeParticipation.classList.remove('champ-erreur');
+    typeParticipation.classList.add('champ-valide');
+    typeParticipationErreur.textContent = '';
+}
 
         const pays = document.getElementById('pays');
         const paysErreur = document.getElementById('pays-erreur');
@@ -296,3 +297,39 @@ const anneeActuelle = document.getElementById('anActu');
 if (anneeActuelle) {
     anneeActuelle.textContent = new Date().getFullYear();
 }
+
+// ---- COMPTE A REBOURS EN TEMPS REEL ----
+const dateCible = new Date('2026-10-25T08:30:00');
+
+function mettreAJourCompteRebours() {
+    const elementJours = document.getElementById('jours');
+    if (!elementJours) return; // la page n'a pas de compte à rebours (pas index.html)
+
+    const maintenant = new Date();
+    const difference = dateCible - maintenant;
+
+    const elementHeures = document.getElementById('heures');
+    const elementMinutes = document.getElementById('minutes');
+    const elementSecondes = document.getElementById('secondes');
+
+    if (difference <= 0) {
+        elementJours.textContent = '0';
+        elementHeures.textContent = '0';
+        elementMinutes.textContent = '0';
+        elementSecondes.textContent = '0';
+        return;
+    }
+
+    const jours = Math.floor(difference / (1000 * 60 * 60 * 24));
+    const heures = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+    const secondes = Math.floor((difference % (1000 * 60)) / 1000);
+
+    elementJours.textContent = jours;
+    elementHeures.textContent = heures;
+    elementMinutes.textContent = minutes;
+    elementSecondes.textContent = secondes;
+}
+
+mettreAJourCompteRebours();
+setInterval(mettreAJourCompteRebours, 1000);
